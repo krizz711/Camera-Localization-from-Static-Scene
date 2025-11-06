@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Decoding The Drawings</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <div id ="startPanel">
+            <input id="fileInput" type="file" accept="video/*"  style="display : none"/>
+            <button id="videoButton">video</button>
+            <button id ="simulationButton">Simulation</button>
+
+        </div>
+        <div id="mainInterface" style="display : none">
+            <div> 
+                <p>Input:</p>
+                <video id="inputVideo" style="display: none"></video>
+                <canvas id="videoCanvas"></canvas>
+                <canvas id="simulationCanvas" width="1280" height="720"></canvas>
+                 
+
+                <p>Directions:</p>
+                <canvas id="directionsCanvas" width="1280" height="720"></canvas>
+
+                <p>Distortion:</p>
+                <canvas id="distortionCanvas"></canvas>
+
+                <p>Segmentation:</p>
+                <canvas id="segmentationCanvas"></canvas>
+            </div>
+            <div> 
+                <p>Output:</p>
+                <canvas id="outputCanvas" width="800" height="1400"></canvas>
+            </div>
+        </div>
+        
+        <script src="input.js"></script>
+        <script src="vector.js"></script>
+        <script src="math.js"></script>
+        <script src ="parameter.js"></script>
+         <script src ="imageProcessing.js"></script>
+        <script src ="estimator.js"></script>
+        <script src ="output.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/three@0.110.0/build/three.min.js"></script>
+        <script src="simulator.js"></script>
+        <script src="directionsViewer.js"></script>
+         
+        <script src="main.js"></script>
+         
+    </body>
+</html>
